@@ -1,0 +1,15 @@
+# Example Terraform variables for AWS Mumbai (ap-south-1) staging.
+# Copy to staging.tfvars and fill real values before running `terraform plan`.
+# NEVER commit real secrets or production credentials.
+
+project_name              = "agentic-commerce"
+environment               = "staging"
+aws_region                = "ap-south-1"
+rds_instance_class        = "db.t4g.medium"
+rds_multi_az              = false
+rds_backup_retention_days = 7
+redis_node_type           = "cache.t4g.small"
+acm_certificate_arn       = "" # Set arn:aws:acm:ap-south-1:<account>:certificate/<id> for HTTPS
+cors_origins              = "https://staging.example.in"
+backend_desired_count     = 2
+frontend_desired_count    = 2

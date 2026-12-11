@@ -1,0 +1,89 @@
+{
+  "expo": {
+    "name": "Wildcatter Commerce",
+    "slug": "wildcatter-commerce",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "agenticcommerce",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.agenticcommerce.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Capture product photos for visual product discovery.",
+        "NSPhotoLibraryUsageDescription": "Choose product images from your gallery for visual search.",
+        "NSMicrophoneUsageDescription": "Use push-to-talk voice shopping across 9 Indic languages.",
+        "LSApplicationQueriesSchemes": [
+          "upi",
+          "tez",
+          "phonepe",
+          "paytmmp",
+          "bhim"
+        ]
+      }
+    },
+    "android": {
+      "package": "in.agenticcommerce.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D9488"
+      },
+      "allowBackup": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "agenticcommerce",
+              "host": "payment-return"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Agentic Commerce India to access photos for visual product search.",
+          "cameraPermission": "Allow Agentic Commerce India to use your camera for visual product search."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0",
+            "usesCleartextTraffic": false
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
